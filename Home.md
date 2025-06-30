@@ -22,5 +22,3 @@ DockedUp addresses the limitations of `docker ps` and `docker stats` by providin
 - Clear insights into complex `docker-compose` stacks at a glance.
 
 Built with [Rich](https://github.com/Textualize/rich) and [Typer](https://github.com/tiangolo/typer), DockedUp is lightweight, Python-based, and MIT-licensed. Get started by visiting the [Installation](Installation.md) page or explore the [GitHub repository](https://github.com/anilrajrimal1/dockedup).
-
-**Made with ❤️ by [Anil](https://anilrajrimal.com.np) for the Docker community.**
