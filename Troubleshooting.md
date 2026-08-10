@@ -43,6 +43,9 @@ This page provides solutions to common issues when using DockedUp. If your issue
      dockedup
      ```
 
+## Containers Disappear or Stats Show "—"
+This is expected behavior over slow or high-latency connections (SSH/TCP remote hosts): DockedUp keeps the container visible but disables stats for it rather than dropping it from the list if it can't reliably stream stats. See the [Configuration](Configuration.md#remote--ssh-docker-hosts) page for the `--no-stats` flag and the automatic polling mode for remote connections.
+
 ## Performance Issues
 If DockedUp feels slow or unresponsive:
 - Reduce the refresh rate:

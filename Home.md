@@ -13,6 +13,8 @@
 - **Compose Project Grouping**: Organizes containers by their `docker-compose` project for easy navigation.
 - **Emoji + Colors**: Uses visual cues (e.g., 🟢 Up, 🔴 Down, ✅ Healthy) for quick status and health checks.
 - **Interactive Controls**: Navigate with arrow keys and use hotkeys for actions like viewing logs (`l`), restarting (`r`), stopping (`x`), or opening a shell (`s`).
+- **Filter & Project Mode**: Filter the view by name (`/`), or switch to project mode (`p`) to restart or stop every container in a Compose project at once.
+- **Container Details**: Press `i` to inspect a container's image, mounts, networks, and restart policy without leaving the dashboard.
 - **PyPI Package**: Install with a single command: `pipx install dockedup`.
 
 ## Why DockedUp?

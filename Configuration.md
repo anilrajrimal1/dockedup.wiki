@@ -41,4 +41,11 @@ Alternatively, override the context temporarily:
 DOCKER_HOST=tcp://remote-docker:2376 dockedup
 ```
 
+## Remote / SSH Docker Hosts
+Connecting over SSH (`DOCKER_HOST=ssh://user@host`) works, but streaming stats over a remote link is unreliable, so DockedUp automatically switches to a polling mode for CPU/memory stats when it detects a remote connection. If stats collection is still too slow on a high-latency link, disable it entirely:
+
+```bash
+dockedup --no-stats
+```
+
 For usage instructions, see the [Usage](Usage.md) page. For issues with Docker connections, check the [Troubleshooting](Troubleshooting.md) page.
